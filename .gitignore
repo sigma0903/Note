@@ -1,0 +1,14 @@
+# 运行时数据（内容会随使用变化，不放进代码版本库）
+todos.json
+todos.json.bak
+
+# Python 运行缓存
+__pycache__/
+*.pyc
+
+# 自动测试的临时文件夹（正常会自动清理，这里多一层保险）
+_test_tmp_*/
+
+# 教学小实验，不是待办程序本体
+demo_*.py
+demo_todos.json
